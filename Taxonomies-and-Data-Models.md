@@ -1,6 +1,13 @@
 # User 
  -  Can authenticate
  -  Can have more than one Budget
+ -	Can delete budget 
+
+### User Structure 
+	Name: Name of user 
+	id: key for this user 
+	auth_token: federated token used by user to authenticate
+	auth_provider: federated id provider for this user
   
 
 # Budget 
