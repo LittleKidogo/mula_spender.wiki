@@ -11,7 +11,7 @@
  - Contains a spending plan 
 
 
-## Structure 
+### Budget Structure 
 	Name: Name of the budget 
 	Period: The date/time range the budget is valid in
 	Amount in: Amount of resources this budget has been allocated
@@ -26,7 +26,7 @@
 ## Expense Plan Item 
  - This is an area for a planned chunk of expense in a budget e.g `Household`
 
-### Structure
+### Expense Plan Item Structure
 	Name: Name of the item to be bought
 	Due Date: The date the item needs to be bought by 
 	Comments: Any comments to go with this shopping item 
