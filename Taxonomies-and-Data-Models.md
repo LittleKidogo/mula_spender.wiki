@@ -12,10 +12,11 @@
 
 # Budget 
  - Contains an expenses log 
- - Contains a shopping list 
+ - Contains at least on shopping list 
  - Contains an income log 
  - Contains Budget Reports
- - Contains a spending plan 
+ - A budget will usually be split into 1 or more sections
+ - Contains a spending plan one that is generated from shopping list(s)
 
 
 ### Budget Structure 
@@ -24,34 +25,58 @@
 	Amount in: Amount of resources this budget has been allocated
 	Amount out: Amount of resources this budget had expended
 	id: key that identifies this budget 
+	sections: number of splits for a budget
+	spending_categories: categories for spending 
+	income_categories: categories of income
 
 
-# Expense Plan
+# Shopping Category Summary
  - This a curated list of chunks one needs to spend
  - Each budget contains only one of these 
 
-## Expense Plan Item 
+## Shopping Category
  - This is an area for a planned chunk of expense in a budget e.g `Household`
+ - This is generated as an application of a filter (category, location, section)
 
-### Expense Plan Item Structure
+### Shopping Category Item Structure
 	Name: Name of the item to be bought
-	Due Date: The date the item needs to be bought by 
 	Comments: Any comments to go with this shopping item 
 	Category: Category of this planned expense
 
-# Shopping List
- - Contains a list of broken down planned purchases for this bugdet
- - Budgets will contain at least one of these
+# Wants List
+ - This will be created once and locked for a budget (once the budget has began this will be locked)
+ - Contains a list of broken down planned purchases for a budgets sections
+ - Can also be a filter of a sections list by any of the other factors (location, category)
+ - Budgets will contain at least one of these (each budget section gets one of this)
 
-## Shopping List Item 
+## Wants List Item 
  - This is an item of purchase for this budget 
 
-### Shopping List Item Structure 
+### Wants List Item Structure 
 	Name: Name of item to be purchased 
 	Price: Price of item to be purchased
 	Location: Location of purchase for this item 
 	Category: Category that this shopping item falls under from it's expense plan item 
 	Type: The type of purchase that this item falls under 
+
+
+
+# Purchase List
+ - Contains a list of broken down planned purchases for a budgets sections same as 
+	the wants section the key difference is this list has been balanced out with the income amount
+ - Can also be a filter of a sections list by any of the other factors (location, category)
+ - Budgets will contain at least one of these (each budget section gets one of this)
+
+## Purchase List Item 
+ - This is an item of purchase for this budget 
+
+### Purchase List Item Structure 
+	Name: Name of item to be purchased 
+	Price: Price of item to be purchased
+	Location: Location of purchase for this item 
+	Category: Category that this shopping item falls under from it's expense plan item 
+	Type: The type of purchase that this item falls under 
+	actual_price: price of item as entered at shop
 
 # Expense Log 
  - This is an accumulated list of all expinditures that have been done in this budget
@@ -84,3 +109,13 @@
 	id: Id of income item
 
 # Reports / Stats
+ Every budget will contain a summaries section in this section one can have convinience summaries 
+ - All subtotals in the application (sections, categories, types, locations, item)
+ - Account balances these are to be calculated from the income and actual_price totals 
+ - Savings total 
+ - Wants totals 
+ - Purchase list totals 
+ - Expenses totals 
+
+# Savings Sheet
+
