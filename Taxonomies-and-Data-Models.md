@@ -12,7 +12,7 @@
 
 # Budget 
  - Contains an expenses log 
- - Contains at least on shopping list 
+ - Contains at least one shopping list per section, per category
  - Contains an income log 
  - Contains Budget Reports
  - A budget will usually be split into 1 or more sections
@@ -31,10 +31,11 @@
 
 
 # Shopping Category Summary
- - This a curated list of chunks one needs to spend
- - Each budget contains only one of these 
+ - This a curated list of chunks one needs to spend on
+ - Each budget contains only one of these
 
-## Shopping Category
+
+## Shopping Category 
  - This is an area for a planned chunk of expense in a budget e.g `Household`
  - This is generated as an application of a filter (category, location, section)
 
@@ -45,8 +46,8 @@
 
 # Wants List
  - This will be created once and locked for a budget (once the budget has began this will be locked)
- - Contains a list of broken down planned purchases for a budgets sections
- - Can also be a filter of a sections list by any of the other factors (location, category)
+ - Contains a list of broken down planned purchases for a budget's sections
+ - Can also be a filter of a section's list by any of the other factors (location, category)
  - Budgets will contain at least one of these (each budget section gets one of this)
 
 ## Wants List Item 
@@ -109,7 +110,8 @@
 	id: Id of income item
 
 # Reports / Stats
- Every budget will contain a summaries section in this section one can have convinience summaries 
+ Every budget will contain a summaries section in this section one can have 
+	convenience summaries 
  - All subtotals in the application (sections, categories, types, locations, item)
  - Account balances these are to be calculated from the income and actual_price totals 
  - Savings total 
