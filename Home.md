@@ -11,7 +11,8 @@ a budget for.
 
 The application intends to achieve this by enabling users to perfom a number of actions.
 
-	1. Plan a high level expense schedule here one will plan chunks of money to be spent in sections/categories of a budget e.g(house, car, food)
+	1. Plan a high level expense schedule here one will plan chunks of money to be spent 
+		in sections/categories of a budget e.g(house, car, food)
 	2. Plan detailed sector expense e.g for car (oil, fuel, mechanics)
 	3. Log all incomes concerned with a budget 
 	4. Log all expenses incurred in a budget
@@ -22,13 +23,16 @@ This document is a live document expect it't content to change with subject to t
 
 The current stakeholders to be catered for are 
 	
-	* Users -> Users will expect promisrs that the application will work as described and for the purposes it is intended
-	* Developers -> Developers will expect clear and consice description of the functioonality they are expected to build. 
-		They expect to be informed as soon as possible regarding any changes or updates to functionality expected of them.
-	* Product Owner -> The product owner is repsonsible for babying the project to success they are in charge of the 
-		choices made for the products functionality and in charge of making sure that the day to day activities of the 
-		project are actually aligned with the long term vision and goal for the project. It is the product owner who has final
-		say in what is actioned and for what reason as they are entrusted with knowing what is best for the project
+	* Users -> Users will expect promises that the application will aid then in planning and
+		curating budgets.
+	* Developers -> Developers will expect clear and consice description of the functionality 
+		they are expected to build. They expect to be informed as soon as possible regarding any 
+		changes or updates to functionality expected of them.
+	* Product Owner -> The product owner is repsonsible for babying the project to success they are 
+		in charge of the choices made for the products functionality and in charge of making sure 
+		that the day to day activities of the project are actually aligned with the long term visions
+		and goals for the project. It is the product owner who has final say in what is actioned 
+		and for what reason as they are entrusted with knowing what is best for the project
 
 Since the stakeholders in the project are quite different and based on their needs and expertise they require different sets of objectives and 
 documents and since the product design will differe for the stakeholders this document will attempt to present a relevant explanation for each of 
