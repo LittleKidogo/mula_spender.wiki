@@ -21,6 +21,7 @@ endeavour to do this in the following ways.
        list. 
 	5. If the budget is refined the user will now be able to access this 
 	   current budget's particulars including
+
 		- Budget Savings: amount of savins accumulated in this budget
 		- Income Log: Log of all the incoming money for this budget
 		- Expenses Log: This is a log of all the expenses accumulated in budget
