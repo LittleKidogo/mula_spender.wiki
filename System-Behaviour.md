@@ -10,31 +10,27 @@ will chiefly be tasked with aiding users with budgets and savings it will
 endeavour to do this in the following ways. 
 
 ## User traversal through the system 
-	1. User authenticates into the system.
-	2. System lists the users budgets if they have any, if the user is 
-	   new and currently has no budgets the user will then be prompeted
-	   to create a new one by providing the necessary details. After 
-	   creation of a budget user will be redirected to the budget list.
-	3. User will open a budget 
-	4. System will check whether the budget in question is refined? If not
-	   the user will be requests to refine and lock the budget preliminary
-       list. 
-	5. If the budget is refined the user will now be able to access this 
-	   current budget's particulars including
+1. User authenticates into the system.
+2. System lists the users budgets if they have any, if the user is 
+   new and currently has no budgets the user will then be prompeted
+   to create a new one by providing the necessary details. After 
+   creation of a budget user will be redirected to the budget list.
+3. User will open a budget 
+4. System will check whether the budget in question is refined? If not
+   the user will be requests to refine and lock the budget preliminary list. 
+5. If the budget is refined the user will now be able to access this 
+   current budget's particulars including
 
-		- Budget Savings: amount of savins accumulated in this budget
-		- Income Log: Log of all the incoming money for this budget
-		- Expenses Log: This is a log of all the expenses accumulated in budget
-		- Budget Summary: This is a brief of the budget, Usually the budget's 
-		  focal point
-		- Budget Sections: This are splits of a budget i.e when a budget lasts 
-	      a month, each week can be seen as a section.
-        - Preliminary Purchase List: This is a list of all the intended 
-          expenses in a budget. Here one usually puts in their complete wishlist
-	      for the current budget period
-	    - Actual Purchase List: This is a filtering of the preliminary purchase
-          list that only includes the items that fit into the budget after
-          it has been refined
+ - Budget Savings: amount of savins accumulated in this budget
+ - Income Log: Log of all the incoming money for this budget
+ - Expenses Log: This is a log of all the expenses accumulated in budget
+ - Budget Summary: This is a brief of the budget, Usually the budget's focal point
+ - Budget Sections: This are splits of a budget i.e when a budget lasts a month, 
+   each week can be seen as a section.
+ - Preliminary Purchase List: This is a list of all the intended expenses in a budget. 
+   Here one usually puts in their complete wishlist for the current budget period
+ - Actual Purchase List: This is a filtering of the preliminary purchase list 
+   that only includes the items that fit into the budget after it has been refined
 
 # Budget Modules 
 
