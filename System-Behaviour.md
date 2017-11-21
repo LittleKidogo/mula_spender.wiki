@@ -39,4 +39,10 @@ The smaller sections in this budget will be defined in their own documents.
 Please take a look at the budget flowcharts for a more detailed overview of this 
 system's behaviour
 
+![Step 1 ](https://user-images.githubusercontent.com/897731/33081718-a74abee0-cee3-11e7-8698-9df13b2b6199.JPG)
+
+![Step 2 ](https://user-images.githubusercontent.com/897731/33081719-a7824f40-cee3-11e7-92af-26fbb848f2fc.JPG)
+
+
+
  
