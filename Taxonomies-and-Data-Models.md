@@ -8,6 +8,8 @@
 	id: key for this user 
 	auth_token: federated token used by user to authenticate
 	auth_provider: federated id provider for this user
+        budgets: list of user's budgets
+
   
 
 # Budget 
@@ -24,10 +26,12 @@
 	Period: The date/time range the budget is valid in
 	Amount in: Amount of resources this budget has been allocated
 	Amount out: Amount of resources this budget had expended
-	id: key that identifies this budget 
+	id: a key that identifies this budget 
 	sections: number of splits for a budget
 	spending_categories: categories for spending 
 	income_categories: categories of income
+        user_id: id of budget owner 
+        is_active: boolean that checks whether this budget is currently in use
 
 
 # Shopping Category Summary
@@ -43,9 +47,10 @@
 	Name: Name of the item to be bought
 	Comments: Any comments to go with this shopping item 
 	Category: Category of this planned expense
+        budget_id: id of the budget this category belongs too
 
 # Wants List
- - This will be created once and locked for a budget (once the budget has began this will be locked)
+ - This will be created once and locked for a budget (once the budget has begun this will be locked)
  - Contains a list of broken down planned purchases for a budget's sections
  - Can also be a filter of a section's list by any of the other factors (location, category)
  - Budgets will contain at least one of these (each budget section gets one of this)
@@ -57,8 +62,9 @@
 	Name: Name of item to be purchased 
 	Price: Price of item to be purchased
 	Location: Location of purchase for this item 
-	Category: Category that this shopping item falls under from it's expense plan item 
+	Category: Category that this shopping item falls under from its expense plan item 
 	Type: The type of purchase that this item falls under 
+        budget_id: id of the budget this want falls in
 
 
 
@@ -75,12 +81,13 @@
 	Name: Name of item to be purchased 
 	Price: Price of item to be purchased
 	Location: Location of purchase for this item 
-	Category: Category that this shopping item falls under from it's expense plan item 
+	Category: Category that this shopping item falls under from its expense plan item 
 	Type: The type of purchase that this item falls under 
 	actual_price: price of item as entered at shop
+        budget_id: budget where this is purchased in
 
 # Expense Log 
- - This is an accumulated list of all expinditures that have been done in this budget
+ - This is an accumulated list of all expenditures that have been done in this budget
  - Budgets will contain at least one of these
 
 ## Expense 
@@ -89,10 +96,11 @@
 ### Expense Structure
 	Date: Date when this amount was spent
 	Name: The label of this expense 
-	Cost: Amount of money spent for this 
+	Cost: Amount of money spent on this 
 	Type: This is the type of expenditure this should be derived from the ones set for this budget
 	Category: This is the category this expenditure falls under 
-	Payment Method: This si the method of payment used for this expense
+	Payment Method: This is the method of payment used for this expense
+        budget_id: id of the budget this expense belongs to
 	
 # Income Log 
  - This is an accumulated list of amounts of money allocated to this budget 
@@ -108,6 +116,16 @@
 	Date: Date available 
 	Comments: Any Comments 
 	id: Id of income item
+        budget_id: id of the budget this income log belongs to 
+## Savings Log 
+- This is a list of all the savings items added to this budget
+
+### Savings log Item Structure
+    Name: Name of item
+    Amount: Amount allocated 
+    Category: Category Saved for (could be a new one or linked to budget categories
+    budget_id: the key of the budget this item is being added to 
+    id: a key that identifies a log item 
 
 # Reports / Stats
  Every budget will contain a summaries section in this section one can have 
