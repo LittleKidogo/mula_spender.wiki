@@ -1,14 +1,15 @@
 # 15/02/2018 
+## Changelog 
 1. Added ER Diagram for some basic entities
 2. Work Remaining is to add Savings and Reports Entities
 
 After going through the app with we came up with the following ER Diagram for the application 
 this will likely be updated soon 
 ![ER Diagram 15/02/2018](https://user-images.githubusercontent.com/897731/36246845-4b8d21e8-123a-11e8-9ace-056da86e02ed.png)
-# User 
- -  Can authenticate
- -  Can have more than one Budget
- -	Can delete budget 
+# User  
+ - Can authenticate
+ - Can have more than one Budget
+ - Can delete budget 
 
 ### User Fields 
 Name: Name of user 
