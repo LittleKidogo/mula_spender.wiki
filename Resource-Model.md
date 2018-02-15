@@ -63,7 +63,7 @@ budget_id: id of the budget this category belongs too
  - Can also be a filter of a section's list by any of the other factors (location, category)
  - Budgets will contain at least one of these (each budget section gets one of this)
 
-## Wants List Item 
+## Wants List Item (Uses Purchase Item Schema)
  - This is an item of purchase for this budget 
 
 ### Wants List Item Field 
