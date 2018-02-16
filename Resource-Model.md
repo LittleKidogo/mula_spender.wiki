@@ -1,5 +1,6 @@
+# 16/02/2018
+![NEW ER](https://user-images.githubusercontent.com/897731/36303147-c549e26c-1313-11e8-8f43-14f6723c8085.png)
 # 15/02/2018 
-## Changelog 
 1. Added ER Diagram for some basic entities
 2. Work Remaining is to add Savings and Reports Entities
 
