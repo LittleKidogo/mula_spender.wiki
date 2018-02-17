@@ -1,6 +1,9 @@
 # 17/02/2018 
 - Added a User Stories section
 - Bundled the User flow into the User Stories Section 
+Todo
+- [ ] Convert user stories to epics & issues
+
 
 # 16/02/2018
 - Modified entities
