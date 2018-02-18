@@ -15,6 +15,10 @@ In order for system to support this, the system needs to be designed around a nu
 11. As a user, I want to create a shopping list from previous expenses or shopping lists 
 12. As a user, I want to split my MoneyLog into a number of even parts to enable me to plan in more detail
 13. As a user, I want to review a section's shopping list to compare it with the reality of my needs
+14. As a user, I expect the app to calculate the price of an item when I provide its weight and price per weight to ensure I am staying within target
+15. As a user, I want to be able to remove an expense while shopping to enable me to return items.
+16. As a user, I want the application to let me know the projected cost for a filter before I shop so that I know the total to keep within
+17. As a user, I need the application to allow me to record an expense and associate it to an item on the shopping list which allows me to buy items I didn't plan on buying
 
 
 # User flows through the application
@@ -33,7 +37,7 @@ In order for system to support this, the system needs to be designed around a nu
 - A user should be able to generate a wants list for a particular filter if they have had it in one of their budgets.
 
 ### User Chooses a MoneyLog
-- Either from the list of MoneyLogs or from creation a user then chooses a moneylog to work with
+- Either from the list of MoneyLogs or from creating, a user then chooses a MoneyLog to work with
 
 ### User Generates a purchase list 
 - A user then generates a purchase list from the wants list by adjusting it so the total cost for purchase list is less than the allocated amount (could also filter amount)
