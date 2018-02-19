@@ -1,6 +1,7 @@
 # 19/02/2018
 - Added some user stories as issue in the application 
 - Added some tests for the user controller
+- Added reports as requirements in the resource model.
 
 ## TODO 
 - Add user authentication  
