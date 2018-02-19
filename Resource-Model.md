@@ -1,3 +1,10 @@
+# 17/02/2018
+Reports expected by user 
+- Total Expenses so far 
+- Current unspent balance 
+- Expenses for a filter (category, location, section, type)
+- List of purchased stuff 
+
 # 16/02/2018
 ![NEW ER](https://user-images.githubusercontent.com/897731/36303147-c549e26c-1313-11e8-8f43-14f6723c8085.png)
 # 15/02/2018 
