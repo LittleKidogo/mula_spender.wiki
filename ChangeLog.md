@@ -1,8 +1,18 @@
+# 19/02/2018
+- Added some user stories as issue in the application 
+- Added some tests for the user controller
+
+## TODO 
+- Add user authentication  
+- Add functionality to add users
+- Set up authentication pipelines 
+- Add fall back module for errors across the app
+
 # 17/02/2018 
 - Added a User Stories section
 - Bundled the User flow into the User Stories Section 
 Todo
-- [ ] Convert user stories to epics & issues
+- [ ] Convert all user stories to epics & issues
 
 
 # 16/02/2018
