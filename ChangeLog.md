@@ -4,7 +4,7 @@
 - Added reports as requirements in the resource model.
 
 ## TODO 
-- Add user authentication  
+- Add user authentication using guardian [guardian ](https://github.com/ueberauth/guardian)
 - Add functionality to add users
 - Set up authentication pipelines 
 - Add fall back module for errors across the app
