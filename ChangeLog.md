@@ -1,3 +1,12 @@
+# 20/02/2018 
+- Added Guardian as an auth provider on the system 
+- Set up a username, password system to authenticate into the system 
+- Set up an auth pipeline 
+
+## TODO 
+- Build out social authentication 
+- Add authentication to api scope 
+
 # 19/02/2018
 - Added some user stories as issue in the application 
 - Added some tests for the user controller
@@ -13,8 +22,7 @@
 - Added a User Stories section
 - Bundled the User flow into the User Stories Section 
 Todo
-- [ ] Convert all user stories to epics & issues
-
+-Convert all user stories to epics & issues
 
 # 16/02/2018
 - Modified entities
