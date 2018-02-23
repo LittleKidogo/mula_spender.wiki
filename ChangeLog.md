@@ -1,3 +1,9 @@
+# 23/02/2018 
+- Removed the username, password auth system and integrate google as a federated auth provider
+- Move application to use Phoenix contexts rather than models 
+- Modify tests for user and views 
+
+
 # 20/02/2018 
 - Added Guardian as an auth provider on the system 
 - Set up a username, password system to authenticate into the system 
