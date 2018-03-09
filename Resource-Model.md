@@ -21,10 +21,10 @@ this will likely be updated soon
 
 ### User Fields 
 Name: Name of user 
-id: key for this user 
-auth_token: federated token used by user to authenticate
-auth_provider: federated id provider for this user
-budgets: list of user's budgets
+- id: key for this user 
+- auth_token: federated token used by user to authenticate
+- auth_provider: federated id provider for this user
+- budgets: list of user's budgets
 
   
 
@@ -38,16 +38,16 @@ budgets: list of user's budgets
 
 
 ### Money Log Fields 
-Name: Name of the budget 
-Period: The date/time range the budget is valid in
-Amount in: Amount of resources this budget has been allocated
-Amount out: Amount of resources this budget had expended
-id: a key that identifies this budget 
-sections: number of splits for a budget
-spending_categories: categories for spending 
-income_categories: categories of income
-user_id: id of budget owner 
-is_active: boolean that checks whether this budget is currently in use
+- Name: Name of the budget 
+- Period: The date/time range the budget is valid in
+- Amount in: Amount of resources this budget has been allocated
+- Amount out: Amount of resources this budget had expended
+- id: a key that identifies this budget 
+- sections: number of splits for a budget
+- spending_categories: categories for spending 
+- income_categories: categories of income
+- user_id: id of budget owner 
+- is_active: boolean that checks whether this budget is currently in use
 
 
 # Log Category Summary
@@ -61,10 +61,10 @@ is_active: boolean that checks whether this budget is currently in use
  - This is generated as an application of a filter (category, location, section)
 
 ### Log Category Fields
-Name: Name of the item to be bought
-Comments: Any comments to go with this shopping item 
-Category: Category of this planned expense
-budget_id: id of the budget this category belongs too
+- Name: Name of the item to be bought
+- Comments: Any comments to go with this shopping item 
+- Category: Category of this planned expense
+- budget_id: id of the budget this category belongs too
 
 # Wants List
  - This will be created once and locked for a budget (once the budget has begun this will be locked)
@@ -76,14 +76,14 @@ budget_id: id of the budget this category belongs too
  - This is an item of purchase for this budget 
 
 ### Wants List Item Field 
-Name: Name of item to be purchased 
-Price: Price of item to be purchased
-Location: Location of purchase for this item 
-Category: Category that this shopping item falls under from its expense plan item 
-Type: The type of purchase that this item falls under 
-budget_id: id of the budget this want falls in
-price: a price of an item as entered at a shop or as planned 
-status: status of this item could be want | purchase | expense | pending 
+- Name: Name of item to be purchased 
+- Price: Price of item to be purchased
+- Location: Location of purchase for this item 
+- Category: Category that this shopping item falls under from its expense plan item 
+- Type: The type of purchase that this item falls under 
+- budget_id: id of the budget this want falls in
+- price: a price of an item as entered at a shop or as planned 
+- status: status of this item could be want | purchase | expense | pending 
 
 
 
@@ -96,13 +96,13 @@ status: status of this item could be want | purchase | expense | pending
  - This is an item of purchase for this budget 
 
 ### Purchase List Item Structure 
-Name: Name of item to be purchased 
-Price: Price of item to be purchased
-Location: Location of purchase for this item 
-Category: Category that this shopping item falls under from its expense plan item 
-Type: The type of purchase that this item falls under 
-price: the price of the item as entered at the shop or as planned
-budget_id: budget where this is purchased in
+- Name: Name of item to be purchased 
+- Price: Price of item to be purchased
+- Location: Location of purchase for this item 
+- Category: Category that this shopping item falls under from its expense plan item 
+- Type: The type of purchase that this item falls under 
+- price: the price of the item as entered at the shop or as planned
+- budget_id: budget where this is purchased in
 
 # Expense Log 
  - This is an accumulated list of all expenditures that have been done in this budget
@@ -112,13 +112,13 @@ budget_id: budget where this is purchased in
  - This is any transaction that requires a credit from this budgets allocated amount
 
 ### Expense Log Fields 
-Date: Date when this amount was spent
-Name: The label of this expense 
-Cost: Amount of money spent on this 
-Type: This is the type of expenditure this should be derived from the ones set for this budget
-Category: This is the category this expenditure falls under 
-Payment Method: This is the method of payment used for this expense
-budget_id: id of the budget this expense belongs to
+- Date: Date when this amount was spent
+- Name: The label of this expense 
+- Cost: Amount of money spent on this 
+- Type: This is the type of expenditure this should be derived from the ones set for this budget
+- Category: This is the category this expenditure falls under 
+- Payment Method: This is the method of payment used for this expense
+- budget_id: id of the budget this expense belongs to
 
 # Payment Methods
 A list of a users methods of payment for now just name and id later we will build this up to accounts?
@@ -127,9 +127,9 @@ A list of a users methods of payment for now just name and id later we will buil
 - This is an item in the options of payment methods in a budget 
 
 ### Payment Method Fields 
-name: name of this method 
-id: id of this method
-money_log: id of the money log this method belongs to
+- name: name of this method 
+- id: id of this method
+- money_log: id of the money log this method belongs to
 	
 # Income Log 
  - This is an accumulated list of amounts of money allocated to this budget 
@@ -139,23 +139,23 @@ money_log: id of the money log this method belongs to
 - This is every instance where this budget has gotten money allocated to it 
 
 ### Income Log Item Structure
-Name: the label for the income
-Amount: Amount allocated 
-Type: Type of income 
-Date: Date available 
-Comments: Any Comments 
-id: Id of income item
-money_log_id: id of the budget this income log belongs to 
+- Name: the label for the income
+- Amount: Amount allocated 
+- Type: Type of income 
+- Date: Date available 
+- Comments: Any Comments 
+- id: Id of income item
+- money_log_id: id of the budget this income log belongs to 
 
 ## Savings Log 
 - This is a list of all the savings items added to this budget
 
 ### Savings log Item Structure
-Name: Name of item
-Amount: Amount allocated 
-Category: Category Saved for (could be a new one or linked to budget categories
-budget_id: the key of the budget this item is being added to 
-id: a key that identifies a log item 
+- Name: Name of item
+- Amount: Amount allocated 
+- Category: Category Saved for (could be a new one or linked to budget categories
+- budget_id: the key of the budget this item is being added to 
+- id: a key that identifies a log item 
 
 # Reports / Stats
  Every budget will contain a summaries section in this section one can have 
