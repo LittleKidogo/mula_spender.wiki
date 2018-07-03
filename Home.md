@@ -1,22 +1,20 @@
-# Welcome to the Budgetinization wiki!
+# Spender
 
-This wiki will be used as a living document to enhance the development of the budget application.
+Spender is an application that enables a user to go through a number of steps grouped together in themes that we will refer to as phases. These phases are designed to enable a user to spend their money with confidence
 
-# Introduction
-This document is meant to act a development bible for the stakeholders involved in this project. It shall be used to describe the what, the how and most importantly the why for this project. This application is being developed to aid the end users to create, maintain and abide by budgets for whatever reason that they need a budget for.
+In going through these phases a user commits to and takes a number of actions that resolve in a user planning for the utilization of their resources.
 
-# The application intends to achieve this by enabling users to perform a number of actions.
+We have quite a few phases in the application but the important ones to know are the following.
 
-1. Plan a high-level expense schedule here one will plan chunks of money 
-    to be spent in sections/categories of a budget e.g(house, car, food)
-2. Plan detailed sector expense e.g for car (oil, fuel, mechanics)
-3. Log all incomes concerned with a budget 
-4. Log all expenses incurred in a budget
-5. Generate reports and predictions required by a user for a budget
-We shall use this document to detail architectural decisions for the project for the various stakeholders involved. This document is a live document expect it's content to change with respect to the needs of the stakeholders.
+## Creation Phase 
+Users will create and populate MoneyLogs. They will be required to provide at least a name for their money log additional actions here will be to populate a wishlist for the MoneyLog in question.
 
-# Stakeholders 
-1. **Users**: Users will expect promises that the application will aid them in planning and curating budgets.
-2. **Developers**: Developers will expect the clear and concise description of the functionality they are expected to build. They expect to be informed as soon as possible regarding any changes or updates to functionality expected of them.
-3. **Product Owner**:The product owner is responsible for babying the project to success, they are in charge of the choices made for the product's functionality and in charge of making sure that the day to day activities of the project are actually aligned with the long-term visions and goals for the project. It is the product owner who has final say in what is actioned and for what reason, as they are entrusted with knowing what is best for the project.
-Since the stakeholders in the project are quite different and based on their needs and expertise they require different sets of objectives and documents and since the product design will differ for the stakeholders this document will attempt to present a relevant explanation for each of the stakeholders involved. We shall be using a number of tools to provide these specifications - Flow Charts - Data Model Descriptions - User stories
+## Planning Phase 
+In this phase, a user will curate the resources they have by recording the amount of money they have available for a MoneyLog in addition to this the user will go through refining their MoneyLog which will constitute actions like 
+setting the start and end date,  dividing the MoneyLog into Sections, linking wishlist items to Sections thereby making them shopping items and a few more
+
+## Using Phase
+In this phase, a user will now be acting on the plans made in the previous phases, this phase provides the functions expected in a traditional budget app where a user will be recording their expenses after they have occurred.
+
+## Review Phase
+This phase runs in tandem with the Using phase, i.e it happens at the same time the Using Phase is happening. During this phase, a user will be able to analyze their expenditures in comparison to their plans. The information gained during this phase enables users to adjust and learn about what habits to maintain to keep achieving a certain standard
