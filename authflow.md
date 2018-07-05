@@ -1,1 +1,2 @@
-![Authentication Flow](https://user-images.githubusercontent.com/897731/42310063-bbbf22c2-803a-11e8-8135-99f761c9ca8c.png)
+This phase allows a user to join the service and start using the functionality provided by the application
+![mula_auth_phase](https://user-images.githubusercontent.com/897731/42310299-5931253c-803b-11e8-9b03-3556a14bef42.png)
