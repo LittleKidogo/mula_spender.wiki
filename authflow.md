@@ -1,0 +1,1 @@
+![Authentication Flow](https://user-images.githubusercontent.com/897731/42310063-bbbf22c2-803a-11e8-8135-99f761c9ca8c.png)
