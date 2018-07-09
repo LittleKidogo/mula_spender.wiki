@@ -24,3 +24,8 @@ This action allows a user to divide their `MoneyLog` into smaller chunks `LogSec
 
 [Add Sections Flow](https://github.com/LittleKidogo/spender/wiki/addsectionsflow)
 
+### Refine MoneyLog
+This action allows a user to assign `WishListItems` in their `MoneyLog` to `LogSections` that way the items will have planned purchase dates and also helps us to separate shopping items from wishlist items since only wishlist items tagged with a `LogSection` are considered as items to be purchased. 
+
+[Refine Moneylog Flow](https://github.com/LittleKidogo/spender/wiki/refinemoneylogflow)
+
