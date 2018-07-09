@@ -1,0 +1,3 @@
+This flow allows a user to split their `MoneyLog` into any number of `LogSecgtions` that they can plan for and utilize in separation. `LogSections` are sequential each will last the amount of time that results dividing the `MoneyLog` period by the number of `LogSections`
+
+![mula_planning_phase_add_sections](https://user-images.githubusercontent.com/897731/42454626-431e415a-8390-11e8-96c5-ea146d2e61a9.png)
