@@ -19,3 +19,8 @@ This action allows a user of the application to create an `IncomeLog` in a `Mone
 
 [Record Income Flow](https://github.com/LittleKidogo/spender/wiki/recordincomeflow)
 
+### Add Sections
+This action allows a user to divide their `MoneyLog` into smaller chunks `LogSections` that they can deal with separately it is one of the initial phases that Mula provides to enable us. Look at it this way would you want to deal with your annual budget as a whole or go through it monthly?
+
+[Add Sections Flow](https://github.com/LittleKidogo/spender/wiki/addsectionsflow)
+
