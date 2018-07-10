@@ -10,6 +10,22 @@ This phase allows a user to join the service and start using the functionality p
 
 [Authentication Flow](https://github.com/LittleKidogo/spender/wiki/authflow)
 
+## Wishlist Phase
+The Wishlist phase is where users create and populate MoneyLogs. 
+They will be required to provide at least a name for their money log additional actions here will provide to functionality to populate a wishlist for the MoneyLog in question.
+
+### Create MoneyLog 
+This action allows a user to create a `MoneyLog` on the service durong this step a user needs only to provide a name for the `MoneyLog` thereby committing to the intent of this `MoneyLog`
+
+[Create MoneyLog](https://github.com/LittleKidogo/spender/wiki/createmoneylogflow)
+
+
+### Curate Wishlist 
+This action allows user of the service to build a `WishList` within a `MoneyLog` this list serves as a draft for the `ShoppingList` that the user will create as they refine the MoneyLog in the Planning Phase
+
+[Curate WishList](https://github.com/LittleKidogo/spender/wiki/curatewishlistflow)
+
+
 ## Planning Phase 
 The planning phase is where the basis of all the work in the application occurs, in this phase, we allow users on the system to plan how resources in a `MoneyLog` will be allocated. 
 This phase has a number of major actions associated with it 
