@@ -45,3 +45,9 @@ This action allows a user to assign `WishListItems` in their `MoneyLog` to `LogS
 
 [Refine Moneylog Flow](https://github.com/LittleKidogo/spender/wiki/refinemoneylogflow)
 
+
+## Using Phase 
+This phase is what traditional budgeting applications would provide as an application. 
+This phase allows a user to record expenses and link those expenses to the plans the use made previously. Expenditures are linked to plans using Log Categories created in the planning phase
+
+[Using Moneylog Flow](https://github.com/LittleKidogo/spender/wiki/usingmoneylogflow)
