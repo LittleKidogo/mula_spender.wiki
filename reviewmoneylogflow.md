@@ -1,0 +1,2 @@
+This phase runs async and concurrently to other phases. It listens for some specific events and data then uses those events and that data to build the report in question
+![qb_reportingphase](https://user-images.githubusercontent.com/897731/45341127-b40a5580-b599-11e8-9e95-f3fad5c5d897.png)
