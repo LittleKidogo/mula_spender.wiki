@@ -51,3 +51,11 @@ This phase is what traditional budgeting applications would provide as an applic
 This phase allows a user to record expenses and link those expenses to the plans the use made previously. Expenditures are linked to plans using Log Categories created in the planning phase
 
 [Using Moneylog Flow](https://github.com/LittleKidogo/spender/wiki/usingmoneylogflow)
+
+
+## Review Phase 
+This phgase really is where all the magic happens, Once a user starts recording expenses it means they are now actively engaging the MoneyLog Application. As such we should start applying concurrent automated reviews on areas we can. 
+We can do this by enabling a user to introspect and compare between their planned expenditiure and the expenses that actually occured.
+Usually this is all te requisite information to get people clear on better spending and planning
+
+[Review Moneylog Flow](https://github.com/LittleKidogo/spender/wiki/reviewmoneylogflow)
